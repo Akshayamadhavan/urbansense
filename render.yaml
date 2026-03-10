@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: urbansense
+    runtime: python
+    buildCommand: "pip install -r requirements.txt && python ml_model/train_model.py"
+    startCommand: "gunicorn app:app -c gunicorn_config.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+```
+
+---
+
+### File 3 — Update `requirements.txt`
+**Open** `requirements.txt` and **replace everything** with:
+```
+flask==3.0.3
+scikit-learn==1.5.1
+pandas==2.2.2
+numpy==1.26.4
+gunicorn==21.2.0

@@ -1,0 +1,61 @@
+text,category,priority
+"There is a huge pile of garbage near the market that has not been collected for days",waste,high
+"Trash bins are overflowing on main street and it smells terrible",waste,high
+"Illegal dumping happening behind the school building",waste,medium
+"Garbage not picked up for a week in our locality",waste,high
+"Waste scattered all around the park area",waste,medium
+"Dead animals lying on the road near sector 5",waste,high
+"The dustbin near bus stop is full and overflowing",waste,low
+"Plastic waste clogging the footpath near the mall",waste,medium
+"Construction debris dumped on the road illegally",waste,medium
+"Medical waste thrown in open ground near hospital",waste,high
+"Large pothole on MG road causing accidents to vehicles",road,high
+"Road is completely broken near the bridge and needs urgent repair",road,high
+"Multiple potholes on NH-48 are damaging vehicles",road,high
+"The speed breaker is broken and missing near school",road,medium
+"Road surface is cracked and uneven on main highway",road,medium
+"Footpath is broken and dangerous for pedestrians",road,low
+"Road markings are faded and not visible at night",road,low
+"Manhole cover missing on the main road causing danger",road,high
+"Road divider is damaged and creating traffic issues",road,medium
+"The underpass road has developed dangerous cracks",road,high
+"Water pipe burst near railway station flooding the area",water,high
+"Drinking water supply has been irregular for 3 days",water,medium
+"Water leaking from main pipeline on Gandhi road",water,high
+"Underground water pipe leakage causing road to sink",water,high
+"No water supply in our area for the past 2 days",water,medium
+"Water coming from taps is dirty and brownish in colour",water,high
+"Water pressure is very low in our apartments",water,low
+"Overhead tank is leaking and water is wasted daily",water,medium
+"Pipeline near park broken and water is flowing on road",water,high
+"Water meter is damaged and showing wrong readings",water,low
+"Drainage system is completely blocked near market area",drainage,high
+"Sewage water flowing on the road due to blocked drain",drainage,high
+"The drain near my house is clogged and causing flooding",drainage,high
+"Open drainage smell is unbearable in the neighborhood",drainage,medium
+"Manhole is overflowing with sewage on main street",drainage,high
+"Drainage pipe broken underground causing waterlogging",drainage,medium
+"Storm drain blocked with debris after heavy rain",drainage,medium
+"Sewage overflow near school is health hazard for children",drainage,high
+"Drain cleaning work not done for several months",drainage,low
+"Gutter outside our colony is blocked and mosquitoes breeding",drainage,medium
+"Streetlight not working on the main road for 3 days",streetlight,medium
+"Multiple streetlights are out on the highway creating danger",streetlight,high
+"The light outside my house has been broken for a week",streetlight,low
+"All streetlights in sector 7 are not functioning",streetlight,high
+"Streetlight pole is leaning dangerously after storm",streetlight,high
+"Solar streetlight panel is damaged and not charging",streetlight,medium
+"Streetlights turning on during daytime and off at night",streetlight,low
+"The light near the ATM is broken making it unsafe",streetlight,medium
+"Flickering streetlight causing problems for drivers at night",streetlight,medium
+"New streetlights installed but never connected to power",streetlight,low
+"Garbage heap growing bigger every day near old city market",waste,high
+"Roadside vendor area has trash piled up since last week",waste,medium
+"Broken road near school causing children to fall",road,high
+"Waterlogging on road due to rain and broken drainage",drainage,high
+"No electricity in streetlights near the cemetery at night",streetlight,high
+"Tap water smells bad and is not fit for drinking",water,high
+"Road construction left incomplete blocking half the road",road,medium
+"Sewer line overflow near residential apartments",drainage,high
+"Power supply to streetlights needs to be checked",streetlight,medium
+"Fresh garbage dumped near the children playing area",waste,high

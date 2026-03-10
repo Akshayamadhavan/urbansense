@@ -1,0 +1,130 @@
+{
+  "info": {
+    "name": "UrbanSense API",
+    "_postman_id": "urbansense-2024",
+    "description": "Complete API collection for UrbanSense - City Issue Management System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {"key": "base_url", "value": "http://127.0.0.1:5000/api"},
+    {"key": "user_token", "value": "REPLACE_AFTER_LOGIN"},
+    {"key": "admin_token", "value": "REPLACE_AFTER_ADMIN_LOGIN"},
+    {"key": "complaint_id", "value": "1"}
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET", "url": "{{base_url}}/health",
+        "description": "Check if the server is running"
+      }
+    },
+    {
+      "name": "User - Register",
+      "request": {
+        "method": "POST", "url": "{{base_url}}/register",
+        "header": [{"key":"Content-Type","value":"application/json"}],
+        "body": {"mode":"raw","raw":"{\"name\":\"Ravi Kumar\",\"email\":\"ravi@example.com\",\"password\":\"test123\",\"phone\":\"9876543210\"}"}
+      }
+    },
+    {
+      "name": "User - Login",
+      "request": {
+        "method": "POST", "url": "{{base_url}}/login",
+        "header": [{"key":"Content-Type","value":"application/json"}],
+        "body": {"mode":"raw","raw":"{\"email\":\"ravi@example.com\",\"password\":\"test123\"}"}
+      }
+    },
+    {
+      "name": "Admin - Login",
+      "request": {
+        "method": "POST", "url": "{{base_url}}/admin/login",
+        "header": [{"key":"Content-Type","value":"application/json"}],
+        "body": {"mode":"raw","raw":"{\"email\":\"admin@urbansense.com\",\"password\":\"admin123\"}"}
+      }
+    },
+    {
+      "name": "ML - Classify Complaint",
+      "request": {
+        "method": "POST", "url": "{{base_url}}/classify",
+        "header": [{"key":"Content-Type","value":"application/json"}],
+        "body": {"mode":"raw","raw":"{\"text\":\"Large pothole on main road causing accidents to vehicles\"}"},
+        "description": "Returns category, department, priority, and confidence"
+      }
+    },
+    {
+      "name": "Submit Complaint",
+      "request": {
+        "method": "POST", "url": "{{base_url}}/complaints",
+        "header": [
+          {"key":"Content-Type","value":"application/json"},
+          {"key":"Authorization","value":"Bearer {{user_token}}"}
+        ],
+        "body": {"mode":"raw","raw":"{\"title\":\"Pothole on MG Road\",\"description\":\"There is a large pothole near the bus stop that is causing accidents\",\"latitude\":12.9716,\"longitude\":77.5946,\"address\":\"MG Road near Bus Stop\"}"}
+      }
+    },
+    {
+      "name": "Upload Complaint Image",
+      "request": {
+        "method": "POST", "url": "{{base_url}}/complaints/upload-image/{{complaint_id}}",
+        "header": [{"key":"Authorization","value":"Bearer {{user_token}}"}],
+        "body": {"mode":"formdata","formdata":[{"key":"image","type":"file","src":""}]}
+      }
+    },
+    {
+      "name": "Get My Complaints",
+      "request": {
+        "method": "GET", "url": "{{base_url}}/complaints/my",
+        "header": [{"key":"Authorization","value":"Bearer {{user_token}}"}]
+      }
+    },
+    {
+      "name": "Get Complaint Status",
+      "request": {
+        "method": "GET", "url": "{{base_url}}/complaints/{{complaint_id}}/status"
+      }
+    },
+    {
+      "name": "Admin - Get All Complaints",
+      "request": {
+        "method": "GET",
+        "url": {"raw":"{{base_url}}/admin/complaints?status=pending&category=road","query":[
+          {"key":"status","value":"pending"},
+          {"key":"category","value":"road","disabled":true}
+        ]},
+        "header": [{"key":"Authorization","value":"Bearer {{admin_token}}"}]
+      }
+    },
+    {
+      "name": "Admin - Update Status",
+      "request": {
+        "method": "PUT", "url": "{{base_url}}/admin/complaints/{{complaint_id}}/status",
+        "header": [
+          {"key":"Content-Type","value":"application/json"},
+          {"key":"Authorization","value":"Bearer {{admin_token}}"}
+        ],
+        "body": {"mode":"raw","raw":"{\"status\":\"in_progress\",\"remarks\":\"Team dispatched to location\"}"}
+      }
+    },
+    {
+      "name": "Admin - Dashboard Stats",
+      "request": {
+        "method": "GET", "url": "{{base_url}}/admin/dashboard",
+        "header": [{"key":"Authorization","value":"Bearer {{admin_token}}"}]
+      }
+    },
+    {
+      "name": "Admin - Analytics",
+      "request": {
+        "method": "GET", "url": "{{base_url}}/admin/analytics",
+        "header": [{"key":"Authorization","value":"Bearer {{admin_token}}"}]
+      }
+    },
+    {
+      "name": "Get Departments",
+      "request": {
+        "method": "GET", "url": "{{base_url}}/departments"
+      }
+    }
+  ]
+}
