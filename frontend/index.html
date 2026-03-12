@@ -686,9 +686,9 @@ async function saveStatus(){
 }
 
 // ── init ──────────────────────────────────────────────────────────────────
-updateNav();
-if(TOKEN && ROLE==='admin') showPage('admin');
-else if(TOKEN && ROLE==='user') showPage('submit');
+// ── init ──────────────────────────────────────────────────────────────────
+logout();
+showPage('home');
 </script>
 </body>
 </html>
